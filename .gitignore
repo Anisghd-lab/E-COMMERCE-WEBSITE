@@ -1,0 +1,7 @@
+# Secrets & Environment (NEVER commit to GitHub)
+.env
+.env.local
+.env.*.local
+node_modules/
+.DS_Store
+*.log

@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="hightech">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>NOVA STORE | Concept Store Futuriste & Multi-Catégories (High-Tech, Mode, Living, Wearables)</title>
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Top Marquee Bar -->
+  <div class="top-announcement-bar">
+    <div class="announcement-track">
+      <span>🔥 GRAND DROP MULTI-UNIVERS • HIGH-TECH • SNEAKERS & STREETWEAR • MONTRES TITANE • CYBER-LIVING • LIVRAISON EXPRESS 69 WILAYAS (24 à 48h) • PAIEMENT À LA LIVRAISON (C.O.D) 🔥</span>
+    </div>
+  </div>
+
+  <!-- Header / Navigation Bar -->
+  <header class="site-header glass-panel">
+    <div class="header-left">
+      <a href="#" class="brand-logo" aria-label="Accueil">
+        <svg class="brand-icon" viewBox="0 0 40 40" fill="none">
+          <circle cx="20" cy="20" r="16" stroke="currentColor" stroke-width="2.5" stroke-dasharray="8,4"/>
+          <circle cx="20" cy="20" r="8" fill="currentColor"/>
+          <circle cx="20" cy="20" r="3" fill="var(--bg-depth)"/>
+        </svg>
+        <div class="brand-text">
+          <span class="brand-name">NOVA_STORE</span>
+        </div>
+      </a>
+    </div>
+
+    <nav class="header-nav">
+      <a href="#showcaseStage" class="nav-link active">⚡ HERO 3D</a>
+      <a href="#flashSaleSection" class="nav-link">🔥 VENTE FLASH</a>
+      <a href="#catalogSection" class="nav-link">📦 CATALOGUE</a>
+    </nav>
+
+    <div class="header-actions">
+      <!-- Cart Button -->
+      <button class="cart-btn glass-pill" id="cartOpenBtn" aria-label="Panier">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <path d="M16 10a4 4 0 0 1-8 0"></path>
+        </svg>
+        <span class="cart-count" id="cartBadge">0</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ==========================================================================
+       SECTION 1 : HERO 3D MULTI-UNIVERS SHOWCASE (ANIMATION TIKTOK SIGNATURE)
+       ========================================================================== -->
+  <main class="showcase-stage" id="showcaseStage">
+    
+    <!-- Dynamic Scenery Backgrounds (Parallax Layers) -->
+    <div class="stage-scenery" id="stageScenery">
+      
+      <!-- 1. High-Tech Cyber Audio Layer -->
+      <div class="scene-layer scene-hightech active" data-scene="hightech">
+        <div class="audio-pulse-ring ring-1"></div>
+        <div class="audio-pulse-ring ring-2"></div>
+        <div class="audio-pulse-ring ring-3"></div>
+        <div class="cyber-grid-floor"></div>
+      </div>
+
+      <!-- 2. Fashion / Sneakerhead Neon Urban Layer -->
+      <div class="scene-layer scene-fashion" data-scene="fashion">
+        <div class="neon-runway-light"></div>
+        <div class="urban-grid-lines"></div>
+      </div>
+
+      <!-- 3. Wearables / Titanium Cyber Watch Layer -->
+      <div class="scene-layer scene-wearables" data-scene="wearables">
+        <div class="biometric-orbit-circle"></div>
+        <div class="gps-radar-sweep"></div>
+      </div>
+
+      <!-- 4. Cyber-Living / Levitating Moon Cosmos Layer -->
+      <div class="scene-layer scene-living" data-scene="living">
+        <div class="cosmos-nebula"></div>
+        <div class="magnetic-field-rings"></div>
+      </div>
+
+    </div>
+
+    <!-- Thematic Floating Interactive Orbitals -->
+    <div class="thematic-orbitals" id="thematicOrbitals">
+      
+      <!-- High-Tech Orbitals -->
+      <div class="orbital-group orbital-hightech active" data-orbital="hightech">
+        <div class="prop-item prop-soundwave" data-depth="0.35">
+          <svg viewBox="0 0 120 60" class="svg-prop">
+            <rect x="10" y="20" width="8" height="20" rx="4" fill="#38bdf8"/>
+            <rect x="26" y="10" width="8" height="40" rx="4" fill="#38bdf8"/>
+            <rect x="42" y="5" width="8" height="50" rx="4" fill="#0284c7"/>
+            <rect x="58" y="15" width="8" height="30" rx="4" fill="#38bdf8"/>
+            <rect x="74" y="2" width="8" height="56" rx="4" fill="#67e8f9"/>
+            <rect x="90" y="18" width="8" height="24" rx="4" fill="#38bdf8"/>
+            <rect x="106" y="25" width="8" height="10" rx="4" fill="#0284c7"/>
+          </svg>
+        </div>
+        <div class="prop-item prop-bluetooth-badge" data-depth="0.22">
+          <svg viewBox="0 0 50 50" class="svg-prop">
+            <circle cx="25" cy="25" r="22" fill="rgba(56,189,248,0.15)" stroke="#38bdf8" stroke-width="2"/>
+            <path d="M22,12 L28,18 L22,25 L28,32 L22,38 M22,12 L22,38 M22,18 L32,25 L22,32" stroke="#38bdf8" stroke-width="2" fill="none"/>
+          </svg>
+        </div>
+      </div>
+
+      <!-- Fashion Orbitals -->
+      <div class="orbital-group orbital-fashion" data-orbital="fashion">
+        <div class="prop-item prop-carbon-shard" data-depth="0.38">
+          <svg viewBox="0 0 90 90" class="svg-prop">
+            <polygon points="45,5 85,25 65,85 15,65" fill="rgba(250,204,21,0.2)" stroke="#facc15" stroke-width="2"/>
+            <text x="45" y="52" font-family="'Space Grotesk', sans-serif" font-weight="900" font-size="14" fill="#facc15" text-anchor="middle">CARBON</text>
+          </svg>
+        </div>
+        <div class="prop-item prop-lightning-bolt" data-depth="0.25">
+          <svg viewBox="0 0 50 80" class="svg-prop">
+            <polygon points="28,2 8,42 24,42 16,78 42,32 26,32" fill="#fde047" stroke="#ca8a04" stroke-width="2" filter="drop-shadow(0 0 10px #facc15)"/>
+          </svg>
+        </div>
+      </div>
+
+      <!-- Wearables Orbitals -->
+      <div class="orbital-group orbital-wearables" data-orbital="wearables">
+        <div class="prop-item prop-heart-pulse" data-depth="0.32">
+          <svg viewBox="0 0 100 50" class="svg-prop">
+            <path d="M5,25 L25,25 L35,10 L45,40 L55,18 L65,32 L75,25 L95,25" fill="none" stroke="#10b981" stroke-width="3" stroke-linecap="round" filter="drop-shadow(0 0 8px #10b981)"/>
+          </svg>
+        </div>
+        <div class="prop-item prop-titanium-badge" data-depth="0.2">
+          <svg viewBox="0 0 60 60" class="svg-prop">
+            <polygon points="30,5 55,20 55,45 30,55 5,45 5,20" fill="rgba(16,185,129,0.15)" stroke="#10b981" stroke-width="2"/>
+            <text x="30" y="35" font-family="'Outfit', sans-serif" font-weight="900" font-size="11" fill="#34d399" text-anchor="middle">100M</text>
+          </svg>
+        </div>
+      </div>
+
+      <!-- Living Orbitals -->
+      <div class="orbital-group orbital-living" data-orbital="living">
+        <div class="prop-item prop-mag-ring" data-depth="0.36">
+          <svg viewBox="0 0 90 90" class="svg-prop spin-slow">
+            <circle cx="45" cy="45" r="38" fill="none" stroke="#c084fc" stroke-width="2" stroke-dasharray="10,6" filter="drop-shadow(0 0 12px #c084fc)"/>
+            <circle cx="45" cy="45" r="22" fill="none" stroke="#e879f9" stroke-width="1.5"/>
+          </svg>
+        </div>
+        <div class="prop-item prop-levitate-sparkle" data-depth="0.24">
+          <svg viewBox="0 0 50 50" class="svg-prop pulse-chakra">
+            <polygon points="25,2 31,18 48,25 31,32 25,48 19,32 2,25 19,18" fill="#f472b6" filter="drop-shadow(0 0 10px #f472b6)"/>
+          </svg>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Central Interactive 3D Product Canvas -->
+    <div class="product-viewport-container" id="productViewport">
+      <div class="hoodie-3d-wrapper" id="hoodie3DWrapper">
+        <div class="hoodie-card" id="hoodieCard">
+          <div class="hoodie-side hoodie-back active">
+            <div class="hoodie-svg-container" id="heroSvgDisplay">
+              <!-- Rendered via app.js -->
+            </div>
+          </div>
+        </div>
+        <div class="hoodie-cast-shadow" id="hoodieShadow"></div>
+      </div>
+
+      <button class="flip-view-btn glass-pill" id="quickView3DBtn" title="Faire pivoter l'objet en 3D">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M21.5 2v6h-6M21.34 15.57a10 10 0 1 1-.57-8.38l5.67-5.67"/>
+        </svg>
+        <span class="flip-text">ROTATION 360° LIVE</span>
+      </button>
+    </div>
+
+    <!-- Product Configuration & Purchase Panel -->
+    <div class="product-info-panel glass-panel" id="productInfoPanel">
+      
+      <div class="product-anime-tag" id="productAnimeTag">
+        <span class="pulse-dot"></span>
+        <span class="tag-text">HIGH-TECH • AUDIO SPATIAL 3D</span>
+      </div>
+
+      <h1 class="product-title" id="productTitle">AURASOUND PRO MAX WIRELESS</h1>
+      
+      <div class="product-pricing-row">
+        <div class="price-wrapper">
+          <span class="current-price" id="currentPrice">14 900 DA</span>
+          <span class="original-price" id="originalPrice">18 500 DA</span>
+        </div>
+        <div class="stock-status">
+          <span class="stock-badge">STOCK DISPONIBLE (18 restants)</span>
+        </div>
+      </div>
+
+      <p class="product-desc" id="productDesc">
+        Casque Hi-Fi sans fil d'exception avec réduction active du bruit hybride ANC 45dB, transducteurs béryllium 40mm et autonomie 65 heures.
+      </p>
+
+      <!-- Category Hero Selector Chips -->
+      <div class="theme-variant-row">
+        <span class="section-label">UNIVERS / SHOWCASE DU MOMENT :</span>
+        <div class="variant-chips">
+          <button class="variant-chip active" data-index="0">
+            <span class="chip-color onepiece-color"></span>
+            <span class="chip-label">🎧 Casque Audio</span>
+          </button>
+          <button class="variant-chip" data-index="1">
+            <span class="chip-color demonslayer-color"></span>
+            <span class="chip-label">👟 Sneakers Carbon</span>
+          </button>
+          <button class="variant-chip" data-index="2">
+            <span class="chip-color aot-color"></span>
+            <span class="chip-label">⌚ Montre Titane</span>
+          </button>
+          <button class="variant-chip" data-index="3">
+            <span class="chip-color naruto-color"></span>
+            <span class="chip-label">🏠 Lampe Lune Lévitation</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Variant / Size Pills -->
+      <div class="size-selector-row">
+        <div class="size-label-row">
+          <span class="section-label" id="variantSelectLabel">CHOISIR L'OPTION / VARIATION :</span>
+        </div>
+        <div class="size-pills" id="sizePills">
+          <!-- Populated dynamically via app.js -->
+        </div>
+      </div>
+
+      <!-- Quantity + Add to Cart Action -->
+      <div class="cta-action-row">
+        <div class="quantity-stepper glass-pill">
+          <button class="qty-btn" id="qtyMinus" aria-label="Diminuer">-</button>
+          <span class="qty-val" id="qtyVal">1</span>
+          <button class="qty-btn" id="qtyPlus" aria-label="Augmenter">+</button>
+        </div>
+
+        <button class="btn-primary-add" id="addToCartBtn">
+          <span class="btn-shine"></span>
+          <span class="btn-text">AJOUTER AU PANIER →</span>
+          <span class="btn-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+          </span>
+        </button>
+      </div>
+
+    </div>
+
+    <!-- Navigation Pagination / Carousel Arrows -->
+    <div class="stage-nav-controls">
+      <button class="stage-arrow arrow-prev" id="prevSlideBtn" aria-label="Précédent">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <polyline points="15 18 9 12 15 6"></polyline>
+        </svg>
+      </button>
+
+      <div class="pagination-thumbs" id="paginationThumbs">
+        <button class="thumb-pill active" data-index="0">01. Audio Hi-Fi</button>
+        <button class="thumb-pill" data-index="1">02. Sneakers</button>
+        <button class="thumb-pill" data-index="2">03. Smartwatch</button>
+        <button class="thumb-pill" data-index="3">04. Lévitation</button>
+      </div>
+
+      <button class="stage-arrow arrow-next" id="nextSlideBtn" aria-label="Suivant">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <polyline points="9 18 15 12 9 6"></polyline>
+        </svg>
+      </button>
+    </div>
+
+  </main>
+
+  <!-- ==========================================================================
+       SECTION 2 : VENTE FLASH SPOTLIGHT (COMPTE À REBOURS ANIMÉ)
+       ========================================================================== -->
+  <section class="flash-sale-section" id="flashSaleSection">
+    <div class="flash-sale-card glass-panel">
+      <div class="flash-badge-row">
+        <span class="flash-flame-badge">⚡ OFFRE FLASH LIMITÉE</span>
+        <div class="countdown-timer">
+          <span class="time-block" id="countHours">04</span> :
+          <span class="time-block" id="countMinutes">28</span> :
+          <span class="time-block" id="countSeconds">45</span>
+        </div>
+      </div>
+
+      <div class="flash-content-grid">
+        <div class="flash-details">
+          <h2>HYPERFLIGHT GEN-3 CARBON • EDITION LIMITÉE</h2>
+          <p>Profitez de -22% de réduction immédiate sur nos sneakers phares avec semelle carbone active. Offre valable jusqu'à épuisement du stock réservé.</p>
+          <div class="stock-progress-wrap">
+            <div class="progress-labels">
+              <span>Stock réclamé : 82%</span>
+              <span class="highlight-urgent">Plus que 4 paires disponibles !</span>
+            </div>
+            <div class="progress-bar">
+              <div class="progress-fill" style="width: 82%;"></div>
+            </div>
+          </div>
+          <div class="flash-cta-row">
+            <span class="flash-price">12 500 DA <del>15 900 DA</del></span>
+            <button class="btn-primary-add" id="flashBuyBtn">COMMANDER EN VENTE FLASH →</button>
+          </div>
+        </div>
+
+        <div class="flash-visual-preview">
+          <svg viewBox="0 0 260 160" class="svg-prop flash-svg-float">
+            <!-- Sneaker SVG Preview -->
+            <path d="M20,120 C40,120 70,125 100,120 C140,115 180,125 240,120 L235,100 C210,85 190,75 160,70 L140,40 C120,40 100,45 90,60 L40,75 C25,85 15,100 20,120 Z" fill="#18181b" stroke="#facc15" stroke-width="2"/>
+            <path d="M30,120 L230,120 L235,135 L25,135 Z" fill="#facc15"/>
+            <circle cx="85" cy="128" r="4" fill="#09090b"/>
+            <circle cx="125" cy="128" r="4" fill="#09090b"/>
+            <circle cx="165" cy="128" r="4" fill="#09090b"/>
+            <path d="M90,70 L130,70" stroke="#fef08a" stroke-width="3"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       SECTION 3 : CATALOGUE MULTI-CATÉGORIES & FILTRES ANIMÉS
+       ========================================================================== -->
+  <section class="catalog-section" id="catalogSection">
+    
+    <div class="catalog-header-wrap">
+      <div class="catalog-title-col">
+        <span class="sub-badge">EXPLORER NOTRE CATALOGUE</span>
+        <h2 class="section-title">TOUS LES PRODUITS & INNOVATIONS</h2>
+      </div>
+
+      <!-- Search & Sort Controls -->
+      <div class="catalog-controls">
+        <div class="search-input-wrap glass-pill">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input type="text" id="catalogSearchInput" placeholder="Rechercher un produit, une marque...">
+        </div>
+
+        <select class="sort-select glass-pill" id="catalogSortSelect">
+          <option value="featured">✨ Populaire & Recommandé</option>
+          <option value="price-asc">📈 Prix : Croissant</option>
+          <option value="price-desc">📉 Prix : Décroissant</option>
+          <option value="rating">⭐ Mieux Notés</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- Animated Category Filter Pills -->
+    <div class="category-filter-bar" id="categoryFilterBar">
+      <button class="cat-pill active" data-category="all">
+        <span class="cat-icon">⚡</span>
+        <span class="cat-name">Tous les Produits</span>
+        <span class="cat-badge" id="count-all">8</span>
+      </button>
+      <button class="cat-pill" data-category="hightech">
+        <span class="cat-icon">🎧</span>
+        <span class="cat-name">High-Tech & Audio</span>
+        <span class="cat-badge" id="count-hightech">3</span>
+      </button>
+      <button class="cat-pill" data-category="fashion">
+        <span class="cat-icon">👟</span>
+        <span class="cat-name">Mode & Streetwear</span>
+        <span class="cat-badge" id="count-fashion">2</span>
+      </button>
+      <button class="cat-pill" data-category="wearables">
+        <span class="cat-icon">⌚</span>
+        <span class="cat-name">Montres & Wearables</span>
+        <span class="cat-badge" id="count-wearables">1</span>
+      </button>
+      <button class="cat-pill" data-category="living">
+        <span class="cat-icon">🏠</span>
+        <span class="cat-name">Maison & Cyber-Living</span>
+        <span class="cat-badge" id="count-living">2</span>
+      </button>
+    </div>
+
+    <!-- Dynamic Animated Product Cards Grid -->
+    <div class="products-grid" id="productsGrid">
+      <!-- Populated dynamically via app.js -->
+    </div>
+
+  </section>
+
+  <!-- ==========================================================================
+       FOOTER
+       ========================================================================== -->
+  <footer class="site-footer glass-panel">
+    <div class="footer-content">
+      <div class="footer-brand">
+        <span class="brand-name">NOVA_STORE</span>
+        <p>Boutique officielle. Expédition rapide et paiement à la livraison.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Catégories</h4>
+        <a href="#catalogSection">High-Tech & Audio</a>
+        <a href="#catalogSection">Mode & Streetwear</a>
+        <a href="#catalogSection">Montres & Wearables</a>
+        <a href="#catalogSection">Maison & Living</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 NOVA_STORE. Tous droits réservés.</p>
+    </div>
+  </footer>
+
+  <!-- ==========================================================================
+       MODALS & SLIDE-OVER PANELS
+       ========================================================================== -->
+  
+  <!-- Interactive Cart Drawer -->
+  <aside class="cart-drawer-backdrop" id="cartBackdrop">
+    <div class="cart-drawer glass-panel" id="cartDrawer">
+      <div class="cart-drawer-header">
+        <div class="drawer-title-wrap">
+          <h2>MON PANIER</h2>
+          <span class="cart-items-count" id="drawerCartCount">(0 articles)</span>
+        </div>
+        <button class="drawer-close-btn" id="cartCloseBtn" aria-label="Fermer">✕</button>
+      </div>
+
+      <div class="cart-items-list" id="cartItemsList">
+        <div class="empty-cart-state" id="emptyCartState">
+          <p>Votre panier est vide pour l'instant.</p>
+          <button class="btn-secondary" id="emptyCartExploreBtn">Explorer le Catalogue</button>
+        </div>
+      </div>
+
+      <div class="cart-drawer-footer">
+        <div class="subtotal-row">
+          <span>Sous-total</span>
+          <span class="subtotal-price" id="cartSubtotal">0 DA</span>
+        </div>
+        <div class="delivery-row">
+          <span>Livraison Express (69 Wilayas • 24-48h)</span>
+          <span class="delivery-price">Gratuite</span>
+        </div>
+        <div class="total-row">
+          <span>Total à payer</span>
+          <span class="total-price" id="cartTotal">0 DA</span>
+        </div>
+        <button class="btn-checkout" id="checkoutBtn">
+          COMMANDER MAINTENANT (PAIEMENT À LA LIVRAISON)
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Cash on Delivery Checkout Modal (69 Wilayas Express) -->
+  <div class="modal-backdrop hidden" id="orderModal">
+    <div class="modal-card glass-panel">
+      <div class="modal-header">
+        <div class="order-modal-title">
+          <span class="badge-express">⚡ LIVRAISON 24 À 48H</span>
+          <h3>COMMANDE EXPRESS (PAIEMENT À LA LIVRAISON)</h3>
+        </div>
+        <button class="modal-close-btn" id="closeOrderModal">✕</button>
+      </div>
+      <div class="modal-body">
+        <form id="orderForm" class="order-form">
+          <div class="order-summary-box" id="orderSummaryBox"></div>
+
+          <div class="admin-grid-two">
+            <div class="admin-field-group">
+              <label class="admin-label">Nom & Prénom * :</label>
+              <input type="text" class="admin-input" id="orderCustName" required placeholder="Ex: Mohamed Amine">
+            </div>
+            <div class="admin-field-group">
+              <label class="admin-label">Numéro de Téléphone * :</label>
+              <input type="tel" class="admin-input" id="orderCustPhone" required placeholder="Ex: 0550 12 34 56">
+            </div>
+          </div>
+
+          <div class="admin-grid-two">
+            <div class="admin-field-group">
+              <label class="admin-label">Wilaya de Destination (69 Wilayas) * :</label>
+              <select class="admin-select" id="orderCustWilaya" required>
+                <option value="">Sélectionnez parmi les 69 Wilayas</option>
+                <option value="01 - Adrar">01 - Adrar</option>
+                <option value="02 - Chlef">02 - Chlef</option>
+                <option value="03 - Laghouat">03 - Laghouat</option>
+                <option value="04 - Oum El Bouaghi">04 - Oum El Bouaghi</option>
+                <option value="05 - Batna">05 - Batna</option>
+                <option value="06 - Béjaïa">06 - Béjaïa</option>
+                <option value="07 - Biskra">07 - Biskra</option>
+                <option value="08 - Béchar">08 - Béchar</option>
+                <option value="09 - Blida">09 - Blida</option>
+                <option value="10 - Bouira">10 - Bouira</option>
+                <option value="11 - Tamanrasset">11 - Tamanrasset</option>
+                <option value="12 - Tébessa">12 - Tébessa</option>
+                <option value="13 - Tlemcen">13 - Tlemcen</option>
+                <option value="14 - Tiaret">14 - Tiaret</option>
+                <option value="15 - Tizi Ouzou">15 - Tizi Ouzou</option>
+                <option value="16 - Alger">16 - Alger</option>
+                <option value="17 - Djelfa">17 - Djelfa</option>
+                <option value="18 - Jijel">18 - Jijel</option>
+                <option value="19 - Sétif">19 - Sétif</option>
+                <option value="20 - Saïda">20 - Saïda</option>
+                <option value="21 - Skikda">21 - Skikda</option>
+                <option value="22 - Sidi Bel Abbès">22 - Sidi Bel Abbès</option>
+                <option value="23 - Annaba">23 - Annaba</option>
+                <option value="24 - Guelma">24 - Guelma</option>
+                <option value="25 - Constantine">25 - Constantine</option>
+                <option value="26 - Médéa">26 - Médéa</option>
+                <option value="27 - Mostaganem">27 - Mostaganem</option>
+                <option value="28 - M'Sila">28 - M'Sila</option>
+                <option value="29 - Mascara">29 - Mascara</option>
+                <option value="30 - Ouargla">30 - Ouargla</option>
+                <option value="31 - Oran">31 - Oran</option>
+                <option value="32 - El Bayadh">32 - El Bayadh</option>
+                <option value="33 - Illizi">33 - Illizi</option>
+                <option value="34 - Bordj Bou Arreridj">34 - Bordj Bou Arreridj</option>
+                <option value="35 - Boumerdès">35 - Boumerdès</option>
+                <option value="36 - El Tarf">36 - El Tarf</option>
+                <option value="37 - Tindouf">37 - Tindouf</option>
+                <option value="38 - Tissemsilt">38 - Tissemsilt</option>
+                <option value="39 - El Oued">39 - El Oued</option>
+                <option value="40 - Khenchela">40 - Khenchela</option>
+                <option value="41 - Souk Ahras">41 - Souk Ahras</option>
+                <option value="42 - Tipaza">42 - Tipaza</option>
+                <option value="43 - Mila">43 - Mila</option>
+                <option value="44 - Aïn Defla">44 - Aïn Defla</option>
+                <option value="45 - Naâma">45 - Naâma</option>
+                <option value="46 - Aïn Témouchent">46 - Aïn Témouchent</option>
+                <option value="47 - Ghardaïa">47 - Ghardaïa</option>
+                <option value="48 - Relizane">48 - Relizane</option>
+                <option value="49 - Timimoun">49 - Timimoun</option>
+                <option value="50 - Bordj Badji Mokhtar">50 - Bordj Badji Mokhtar</option>
+                <option value="51 - Ouled Djellal">51 - Ouled Djellal</option>
+                <option value="52 - Béni Abbès">52 - Béni Abbès</option>
+                <option value="53 - In Salah">53 - In Salah</option>
+                <option value="54 - In Guezzam">54 - In Guezzam</option>
+                <option value="55 - Touggourt">55 - Touggourt</option>
+                <option value="56 - Djanet">56 - Djanet</option>
+                <option value="57 - El M'Ghair">57 - El M'Ghair</option>
+                <option value="58 - El Meniaa">58 - El Meniaa</option>
+                <option value="59 - Aflou">59 - Aflou</option>
+                <option value="60 - Barika">60 - Barika</option>
+                <option value="61 - Ksar Chellala">61 - Ksar Chellala</option>
+                <option value="62 - Messaad">62 - Messaad</option>
+                <option value="63 - Aïn Oussara">63 - Aïn Oussara</option>
+                <option value="64 - Boussaâda">64 - Boussaâda</option>
+                <option value="65 - El Abiodh Sidi Cheikh">65 - El Abiodh Sidi Cheikh</option>
+                <option value="66 - Touggourt Oued Righ">66 - Touggourt Oued Righ</option>
+                <option value="67 - Debila">67 - Debila</option>
+                <option value="68 - Ksar El Boukhari">68 - Ksar El Boukhari</option>
+                <option value="69 - El Eulma">69 - El Eulma</option>
+              </select>
+            </div>
+            <div class="admin-field-group">
+              <label class="admin-label">Commune :</label>
+              <input type="text" class="admin-input" id="orderCustCommune" placeholder="Ex: Bab Ezzouar, Es Senia...">
+            </div>
+          </div>
+
+          <div class="admin-field-group">
+            <label class="admin-label">Adresse de Livraison :</label>
+            <input type="text" class="admin-input" id="orderCustAddress" required placeholder="Rue, quartier, numéro de bâtiment...">
+          </div>
+
+          <button type="submit" class="btn-primary-add" id="orderSubmitBtn" style="margin-top: 14px;">
+            <span class="btn-text">CONFIRMER MA COMMANDE (PAIEMENT À RÉCEPTION)</span>
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Admin & Supabase Control Modal -->
+  <div class="modal-backdrop hidden" id="adminModal">
+    <div class="modal-card admin-modal-card glass-panel">
+      <div class="modal-header">
+        <div class="admin-title-wrap">
+          <span class="admin-badge">ADMIN CONTROL CENTER</span>
+          <h3>Gestion Multi-Produits, Prix & Stocks (Supabase & Android)</h3>
+        </div>
+        <button class="modal-close-btn" id="closeAdminModal">✕</button>
+      </div>
+
+      <div class="admin-modal-tabs">
+        <button class="admin-tab-btn active" data-tab="inventory">📦 Stocks & Prix</button>
+        <button class="admin-tab-btn" data-tab="orders">📋 Commandes & WhatsApp (<span id="adminOrdersBadge">0</span>)</button>
+        <button class="admin-tab-btn" data-tab="supabase">⚡ Connexion Supabase</button>
+        <button class="admin-tab-btn" data-tab="android">📱 Guide Android</button>
+      </div>
+
+      <div class="admin-tab-content active" id="tab-inventory">
+        <div class="admin-field-group">
+          <label class="admin-label">Sélectionner le produit à actualiser :</label>
+          <select class="admin-select" id="adminProductSelect">
+            <!-- Populated via app.js -->
+          </select>
+        </div>
+
+        <div class="admin-grid-two">
+          <div class="admin-field-group">
+            <label class="admin-label">Prix de Vente (DA) :</label>
+            <input type="number" class="admin-input" id="adminPriceInput" min="500" step="100">
+          </div>
+          <div class="admin-field-group">
+            <label class="admin-label">Prix d'Origine / Barré (DA) :</label>
+            <input type="number" class="admin-input" id="adminOrigPriceInput" min="500" step="100">
+          </div>
+        </div>
+
+        <div class="admin-field-group">
+          <label class="admin-label">Stock Total Disponible (Unités) :</label>
+          <input type="number" class="admin-input" id="adminStockInput" min="0">
+        </div>
+
+        <div class="admin-actions-row">
+          <button class="btn-primary-add" id="adminSaveBtn">
+            <span class="btn-text">💾 APPLIQUER LA MODIFICATION SUR SUPABASE</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="admin-tab-content" id="tab-orders">
+        <div class="admin-orders-header">
+          <h4>Commandes Reçues en Direct (Supabase Realtime)</h4>
+          <button class="btn-sm-refresh" id="refreshOrdersBtn">🔄 Actualiser</button>
+        </div>
+        <p class="modal-lead">Suivi des commandes en direct, vérification automatique WhatsApp et notification immédiate si appel téléphonique requis.</p>
+        <div class="admin-orders-list" id="adminOrdersList">
+          <div class="empty-orders-note">Chargement des commandes en cours...</div>
+        </div>
+      </div>
+
+      <div class="admin-tab-content" id="tab-supabase">
+        <p class="modal-lead">Instance Supabase activement connectée en production.</p>
+        <div class="admin-field-group">
+          <label class="admin-label">Supabase Project URL :</label>
+          <input type="text" class="admin-input" id="supabaseUrlInput" readonly value="https://hihqkfltbirmgueaiiby.supabase.co">
+        </div>
+        <div class="admin-field-group">
+          <label class="admin-label">Supabase Anon Key :</label>
+          <input type="password" class="admin-input" id="supabaseAnonKeyInput" readonly value="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...">
+        </div>
+      </div>
+
+      <div class="admin-tab-content" id="tab-android">
+        <p class="modal-lead">Mise à jour en temps réel depuis l'application mobile Android :</p>
+        <div class="code-box-preview">
+          <code>supabase.from("products").update({<br>
+&nbsp;&nbsp;set("price_da", newPrice)<br>
+&nbsp;&nbsp;set("stock_quantity", newStock)<br>
+}) { filter { eq("id", productId) } }</code>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mobile TikTok POV Simulator Bezel -->
+  <div class="phone-simulator-overlay hidden" id="phoneSimulatorOverlay">
+    <div class="phone-mockup-frame">
+      <div class="phone-speaker-notch"></div>
+      <div class="phone-screen-embed" id="phoneScreenEmbed">
+        <div class="phone-live-indicator">
+          <span>● LIVE SYNC (NOVA_STORE MOBILE)</span>
+          <button class="phone-close-btn" id="closePhoneSimBtn">✕</button>
+        </div>
+        <div class="phone-content-mirror" id="phoneContentMirror"></div>
+      </div>
+      <div class="phone-home-indicator"></div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="config.js"></script>
+  <script src="supabase-client.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

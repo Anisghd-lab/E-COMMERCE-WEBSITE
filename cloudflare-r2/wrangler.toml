@@ -1,0 +1,11 @@
+name = "e-commerce-website-r2"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+[vars]
+R2_PUBLIC_URL = "https://pub-e7030705943746398d9ad29859efb92e.r2.dev"
+
+[[r2_buckets]]
+binding = "MEDIA_BUCKET"
+bucket_name = "e-commerce-website-media"
